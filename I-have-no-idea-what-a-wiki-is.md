@@ -14,3 +14,13 @@ Totally haven't been having trouble with keeping the code up-to-date, because I 
 ### 23/3/2022
 
 New day on github and I am totally lost. Got the windows app installed but didn't do any good. I guess this is gonna be my life: either edit a local file and manually copy/paste the code or make infinite commits. Well... there are worse.
+
+
+
+***
+
+
+
+### 4/9/2022
+
+I don't really have time to do anything today, just gonna put a few things here and there... So much time has passed, I have forgotten how to vew the website. I really should do something about this. Btw, I want to make a _sign in_ thinggie in my website and have no idea how to do this. I am going to look this up.
