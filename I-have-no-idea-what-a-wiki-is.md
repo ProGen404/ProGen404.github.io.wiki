@@ -24,3 +24,13 @@ New day on github and I am totally lost. Got the windows app installed but didn'
 ### 4/9/2022
 
 I don't really have time to do anything today, just gonna put a few things here and there... So much time has passed, I have forgotten how to vew the website. I really should do something about this. Btw, I want to make a _sign in_ thinggie in my website and have no idea how to do this. I am going to look this up.
+
+
+
+***
+
+
+
+### 5/9/2022
+
+Whoah! Today I did a lot of stuff. I learned a lot of stuff professionals already know but at least I know more than most of my friends! (Imagine not knowing what python is, lol) I have FINALLY figured out how to use the github desktop app to vew my progress in the browser (or so I think). Still haven't learned the _sign in_ thinggie and I don't think I will learn it anytime soon. I don't think I will continue with the homepage (although I should come up with a better header than that) and I think I will start doing the _About_ page (no idea what I will put in it tho). I'll try to be more active now that I can.
