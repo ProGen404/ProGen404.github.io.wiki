@@ -1,1 +1,1 @@
-> Just in case any of you who is better than me starts boasting and laughting at me, remember you were once in my shoes so show a little patience, will you? It is really _REALLY_ hard for me.
+_Just in case any of you who is better than me starts boasting and laughting at me, remember you were once in my shoes so show a little patience, will you? It is really _REALLY_ hard for me._
