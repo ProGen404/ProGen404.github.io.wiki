@@ -33,4 +33,16 @@ I don't really have time to do anything today, just gonna put a few things here 
 
 ### 5/9/2022
 
-Whoah! Today I did a lot of stuff. I learned a lot of stuff professionals already know but at least I know more than most of my friends! (Imagine not knowing what python is, lol) I have FINALLY figured out how to use the github desktop app to vew my progress in the browser (or so I think) (_Editing Self: No I hadn't._). Still haven't learned the _sign in_ thinggie and I don't think I will learn it anytime soon. I don't think I will continue with the homepage (although I should come up with a better header than that) and I think I will start doing the _About_ page (no idea what I will put in it tho). I'll try to be more active now that I can.
+Whoah! Today I did a lot of stuff. I learned a lot of stuff professionals already know but at least I know more than most of my friends! (Imagine not knowing what python is, lol) I have FINALLY figured out how to use the github desktop app to vew my progress in the browser (or so I think) (_Editing Self: No I hadn't.*_). Still haven't learned the _sign in_ thinggie and I don't think I will learn it anytime soon. I don't think I will continue with the homepage (although I should come up with a better header than that) and I think I will start doing the _About_ page (no idea what I will put in it tho). I'll try to be more active now that I can.
+
+_*Reply to Editing Self: Yes I had (I'm so confused)_
+
+
+
+***
+
+
+
+### 6/9/2022
+
+Today I realised that my website is _NOT_ responsive, meaning that, if you are on pc or any kind of laptop with normal screen, you are ok, you will see my poor design just fine, but if you are using a phone or tablet, BOOM you will see a huge white space somewhere for no apparent reason. I am totally done with the responsiveness thing anyway, so I don't think I care much at this point.
